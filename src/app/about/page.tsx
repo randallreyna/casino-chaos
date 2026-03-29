@@ -2,12 +2,12 @@ export default function AboutPage() {
   return (
     <div className="mx-auto max-w-3xl px-6 py-20">
       <h1 className="mb-4 text-center text-4xl font-bold md:text-5xl">
-        About <span className="text-gradient">Casino Chaos</span>
+        About <span className="text-gradient">Ebetz</span>
       </h1>
 
       <div className="mt-12 space-y-6 text-lg leading-relaxed text-zinc-400">
         <p>
-          Casino Chaos is a live streaming channel dedicated to the thrill of the
+          Ebetz is a live streaming channel dedicated to the thrill of the
           game. From the blackjack table to the sportsbook, we bring you
           real-time action, honest plays, and unfiltered reactions.
         </p>

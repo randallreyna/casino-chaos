@@ -11,8 +11,7 @@ export default function Navbar() {
     <nav className="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-black/80 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         <Link href="/" className="text-2xl font-bold tracking-tight">
-          <span className="text-gradient">Casino</span>
-          <span className="text-white"> Chaos</span>
+          <span className="text-gradient">Ebetz</span>
         </Link>
 
         {/* Desktop nav */}

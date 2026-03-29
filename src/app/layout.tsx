@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Casino Chaos | Live Streams, Sports Bets & Table Games",
+  title: "Ebetz | Live Streams, Sports Bets & Table Games",
   description:
-    "Watch live blackjack, baccarat, sports betting, and more. Join the chaos.",
+    "Watch live blackjack, baccarat, sports betting, and more. Join Ebetz.",
 };
 
 export default function RootLayout({

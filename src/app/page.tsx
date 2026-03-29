@@ -38,7 +38,7 @@ export default function Home() {
         <div className="relative mx-auto max-w-6xl px-6 py-24 text-center md:py-36">
           <h1 className="text-5xl font-bold tracking-tight md:text-7xl">
             Welcome to{" "}
-            <span className="text-gradient">Casino Chaos</span>
+            <span className="text-gradient">Ebetz</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-zinc-400 md:text-xl">
             Live streams. Sports bets. Table games. All the action, all the
@@ -79,7 +79,7 @@ export default function Home() {
       <section className="border-t border-white/5">
         <div className="mx-auto max-w-6xl px-6 py-20 text-center">
           <h2 className="text-3xl font-bold md:text-4xl">
-            Don&apos;t miss the <span className="text-gradient">Chaos</span>
+            Don&apos;t miss <span className="text-gradient">Ebetz</span>
           </h2>
           <p className="mx-auto mt-4 mb-8 max-w-lg text-zinc-400">
             Follow everywhere so you never miss a stream, clip, or hot take.

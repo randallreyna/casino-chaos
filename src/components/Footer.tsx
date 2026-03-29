@@ -8,11 +8,10 @@ export default function Footer() {
         <div className="flex flex-col items-center justify-between gap-6 md:flex-row">
           <div>
             <Link href="/" className="text-xl font-bold tracking-tight">
-              <span className="text-gradient">Casino</span>
-              <span className="text-white"> Chaos</span>
+              <span className="text-gradient">Ebetz</span>
             </Link>
             <p className="mt-2 text-sm text-zinc-500">
-              Live streams, sports bets, and pure chaos.
+              Live streams, sports bets, and big plays.
             </p>
           </div>
 
@@ -22,7 +21,7 @@ export default function Footer() {
         <div className="mt-8 border-t border-white/5 pt-8 text-center text-xs text-zinc-600">
           <p>For entertainment purposes only. Must be 21+ to participate in gambling activities.</p>
           <p className="mt-1">
-            &copy; {new Date().getFullYear()} Casino Chaos. All rights reserved.
+            &copy; {new Date().getFullYear()} Ebetz. All rights reserved.
           </p>
         </div>
       </div>
